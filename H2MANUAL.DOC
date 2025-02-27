@@ -1,0 +1,532 @@
+                      Hostile Takeover 2
+
+
+
+     Welcome to Hostile Takeover 2!  This game has turned out
+so much better than I possibly expected or even hoped for.
+The scope of the game has increased tremendously and it has
+a larger element of strategy instead of luck.  I am extremely
+pleased with HT2 and I hope you will be too.
+     First of all I would like to thank you for registering
+with me.  It is so neat to get letters from all over the
+country from people who appreciate my work.  I also
+appreciate your suggestions and comments.  Almost everything
+that people have said I have already put into HT2 but there
+were a few things I hadn't.  Once I added them, they raised
+the caliber of HT2 even more.  Thank you for your
+encouragement to continue the Hostile Takeover series.
+Please write me and tell me if you like HT2.
+
+     1.   Attack and Defense
+
+     2.   The Map
+
+     3.   Neutral Castles
+
+     4.   Old Pieces
+
+     5.   The Healer
+
+     6.   The Builder
+
+     7.   Turn Report
+
+     8.   Computer Player
+
+     9.   Destination command
+
+     10.   Graphics
+
+     11.  The Future
+
+     12.  Tips, Hints, and Comments
+
+
+
+                   1.   Attack and Defense
+
+     HT2 has a different system of attack and defense from
+HT1.  In HT1 when you attacked a piece, one of the pieces was
+going to die.  I've changed that in HT2.  When a piece
+attacks another piece, IT ONLY TAKES AWAY ONE STRENGTH POINT
+FROM THE PIECE.  The attack does not kill the other piece.
+For example if a strength 6 knight is attacking a strength 5
+pegasus and looses, then the knight is now strength 5.  If he
+attacks again, then the knight has an equal chance of winning
+with the pegasus (5 vs. 5).  This has massively changed the
+way the game is played.  No longer will you get ticked when a
+defense 2 castle kills a pegasus, or an archer takes out a
+war beast.  Instead you will just loose a strength point and
+you can continue attacking until your piece gets too low in
+strength.  At which time you can pull it away from the battle
+and let it recover.  At the beginning of your turn, all
+injured pieces that belong to you will get their strength
+raised by one.  This means that if you have a wolf that is
+down to strength one it will take three turns to bring it
+back up to a full strength of four.  Pieces with higher
+strength now have an advantage.  Because it takes longer to
+kill them, there is a good chance they will survive the
+opponent's turn and if they are really injured then you can
+pull them away from the battle.  It still takes two movements
+to attack so there is a good chance that you will run out of
+movement before you can kill a creature.  This also has a big
+impact on your gold.  Your upkeep cost is made up of not only
+the pieces that are at full strength but also the pieces that
+are hanging around in the background waiting to recover.  In
+most of the games I've played I have run out of gold and had
+to suicide some of my pieces in order to decrease my upkeep.
+It is kind of fun killing your own pieces.  I didn't create
+any special command that will disband an army and I did this
+on purpose.  If you want to kill your own men they must die
+with honor in battle.
+
+
+
+                         2.   The Map
+
+
+     When I started HT2 I knew that I needed a larger playing
+area.  The neutral castles were found too quickly and it was
+too easy to penetrate enemy lines and attack his back
+castles.  I thought about different ways of increasing the
+map size but it mostly involved putting the overview on a
+separate screen and I didn't want to do that.  I play looking
+at the overview screen most of the time but the realview
+screen is necessary in some situations and some people prefer
+using it most of the time.  I did not want the hassle of
+having to flip back and forth between these two screens all
+the time.  The answer came to me when I was playing
+Civilizations.  Their world appears so huge but when I
+actually counted how big it was, it was a little bit smaller
+than my map.  The reason their world appears so big is that
+you can only move one square per turn with most pieces.  The
+amount of movement your pieces have in relation to the size
+of your map determines how big your map appears to be.  Since
+I wanted a world about twice as big as the one in HT1, I cut
+everyone's movement in half.  Actually I didn't cut it
+exactly in half.  I added or subtracted a few movement points
+here or there to make things work out.  At first it feels
+different not having as much movement with your pieces as in
+HT1, but once you get used to it you will see how much better
+it makes the game.  It requires a lot more strategy on
+exactly where you want your pieces to go and it also
+lengthens the game a lot.  I found in HT1 that the first
+person to produce high ranking pieces usually won the game.
+In HT2 it takes a little longer to get those pieces into
+action and your opponent has a chance to produce his own
+special pieces.  A supply line of fresh troops into a battle
+is now a big factor in the game.  You'll also find that
+waiting 6 turns to produce a War Wizard will not seem very
+long any more.  I have also aided you in getting pieces to
+battle scenes by adding roads into the game.  I'll talk about
+that more with the builder.  I've also reduced the burden of
+handling so many more pieces by adding the destination
+command which moves your pieces for you.  I'll talk about
+that later too.  Despite the fact that the map is bigger I
+think you will find that you spend most of your turn in the
+thick of battle instead of trying to manage your pieces.
+There is nothing I hate worse than spending all your time
+trying to get your pieces into position and doing very little
+actual fighting.  One of my biggest gripes with strategy
+games is trying to get 8 or so units together into a boat to
+go to another island where they are promptly killed anyway.
+Well enough griping.  I just want to say that I think you
+will find this game as much if not more as action filled and
+responsive to your wishes as HT1.
+
+
+
+                     3.  Neutral Castles
+
+     When I first determined that neutral castles were going
+to take an active role in the game I wasn't sure how I was
+going to do it.  I thought of many different ways but I
+finally settled on one that was simple but effective.  They
+can increase their own defense.  Here was my problem.
+Suppose that I made neutral castles very hard to take over.
+Since both players start out with one castle they have an
+even chance for taking over a neutral castle.  Once one
+player succeeds, he now has two castle (or twice the chance)
+of taking over another neutral castle as opposed to the first
+player who is still working on his second castle.  This
+caused the games to be very uneven with one player getting
+ahead quickly and winning with power instead of strategy.
+The way I have set up the neutral castles now is they
+increase their defense slowly over a period of time.  They
+still start out with defenses ranging between two and four.
+On the sixth turn they increase their castle defenses by one.
+Every third turn there after they increase their defenses by
+one.  This means by the 24th turn all castle defenses will be
+at nine.  I find that I get a power base of about three to
+six castles and from then on I have to really fight to get
+neutral castles.  This also means that enemy castles are
+usually easier to take over.  I have played many games where
+I have had to create a front line of pieces to stop the
+enemies advances while I am still putting most of my
+resources into taking over neutral castles in the interior.
+
+
+
+                       4.   Old Pieces
+
+
+     Let me start by giving you the new stats for all the old
+pieces and then I'll discuss what changes I made and why.
+
+Piece     Movement     Turns     Strength     Range   Cost
+
+Soldier       8          1           3          1       4
+Archer        8          2           3          3       4
+
+Knight        6          2           6          1       4
+Wolf         16          2           4          1       6
+
+Peg          14          3           5          1       8
+Assassin     10          6           6          2      20
+
+War Beast     8          5           8          1      16
+War Wizard   10          6           6          5      22
+
+Phoenix      16          7           7          1      24
+Healer       10          6           6          4      20
+Builder      10          3           6          1      10
+
+     I didn't make any changes to the soldier but
+surprisingly they feel more effective than they used to be
+for exploration.  I let the archer have a little more
+movement than just half and it's range has been decreased
+from four to three.  I also changed the cost of an attack for
+ranged creatures from 3 to 2.  This means an archer can
+attack 4 times.  The knight is still strong but slow.  The
+wolf has more movement than it used to but it is still at the
+same strength.  The wolf is very effective in taking out your
+opponents weak pieces.  It can get to the weak piece and
+still have enough movement to kill it.  The pegasus has
+slightly less range than before but it is still a good piece.
+The assassin has changed a lot.  It has more strength (5 to
+6), it has more movement and it takes one less turn to
+produce.  I think you will find this is a very effective
+piece now.  The War Beast hasn't changed much.  The War
+Wizard has also changed a lot.  It also has more movement (5
+attacks vs 4) and it takes one less turn to produce it.  I
+also only changed it's range from six to five.  Since most
+movement has been cut in half this actually means that it has
+more range than before.  I think you will find that this is a
+very powerful piece now.  The phoenix still has great
+movement and strength but it now takes seven instead of six
+turns to produce it.  Due to the new way of attack and
+defense it's effectiveness has been reduced but it is still
+one of the best pieces.  I had to handicap the phoenix some
+because it was too powerful in HT1.  The healer and builder
+are both new and will be discussed next.
+
+
+                        5.  The Healer
+
+
+     The healer is one of my new pieces and it one of the
+most powerful in the game.  The healer CAN NOT attack the
+enemy but it can heal your own pieces.  The healer has a
+range of four which means it can spend it's movement healing
+pieces instead of moving around.  It is also useful for
+spotting enemy pieces since it has the second greatest range
+of all pieces.  Like all ranged creatures it takes two
+movement to heal.  It does not heal a piece completely but it
+will increase it's strength by one for each heal.  To use a
+healer just (A)ttack with it like a regular ranged creature.
+A healer can also heal itself.  The strength of the healer is
+strictly for defense.  Unlike an attack where you don't know
+if you are going to hit a piece or not, a healer will always
+heal the piece you direct it to heal.  The healer has decent
+movement, the same number of turns for production as an
+assassin or war wizard, very good range and good strength.
+The makes the healer one of the most essential pieces on a
+battle line.  The overview symbol for the healer is a plus
+sign (how symbolic).
+                            *
+                          * * *
+                            *
+
+
+
+                       6.  The Builder
+
+
+     The builder is the second new piece I added to the game.
+It builds roads which have a movement cost of one.  To use
+the builder just (A)ttack with it like any other range 1
+creature and specify the direction in which you want to road
+to be built.  It cost the builder as many movement points to
+build the road as it does the movement cost of the terrain
+type.  For example it would cost a builder 4 movement points
+to build a road through a forest.  A builder can not build a
+road on the square in which it is standing.  This actually
+saves you movement.  If I made the builder move onto a square
+and then build the road it would cost more movement points.
+For example if you want to build a road through a forest you
+would first have to move there (cost 4) and then build the
+road (cost 4) for a total of eight as opposed to building the
+road first (cost 4) and then moving there (cost 1) for a
+total of five.  The builder has descent movement, average
+turns to produce, good strength and average costs.  The
+strength of a builder is for defense only.  You can not
+attack an enemy piece with a builder.  It will just build a
+road under the enemy piece.  The builder may not sound like
+much but it is a very useful piece.  If you connect your
+castles together with roads you can fortify your castles
+under attack very quickly.  If a battle looks like it might
+stay in one place for a while a few roads will make sure your
+pieces get there as soon as possible.  A road is also useful
+for cutting through swamps, forest, and mountains.  A builder
+can build through high mountains but it cost ten movement
+points to do it.  Another thing is that flying creatures do
+not use roads.  It still takes them two movement points to
+fly over a road as it does any other type of terrain.  Try
+the builder out and I think you will find it useful.  The
+overview symbol for the builder is displayed below.
+                              *
+                            * * *
+                            *   *
+
+
+
+                       7.  Turn Report
+
+
+     I wanted to add a way for a player to see how well he
+did on his turn and how well his opponent did on his.  To
+accomplish this I added the turn report.  It shows up twice
+per turn.  The first time is at the beginning of your turn.
+It tells you what pieces you will get this turn, what pieces
+your opponent lost during his turn and what piece of yours he
+killed.  The icons of the pieces are displayed along the side
+of the real view screen.  The headings are P1 for player 1
+and P2 for player 2.  The + is for what pieces you will get
+this turn and the - is for what pieces were lost.  The
+strength report is located in the overview screen.  It show
+the number of strength points lost for both players during
+the turn and it also keeps track of the total strength points
+lost by both players.  It does not add defense lost by
+neutral castles to either totals but it does add defense lost
+by a players castle.  It also displays the ratio of players
+one's strength lost vs player two's and vice versa.  A ratio
+of less than one (ex .67 ), when your players name is on the
+top of the ratio (ex for player1 : p1/p2), indicates that
+your opponent lost more strength points than you.  A ratio of
+greater than one (ex 1.29) when your players name is on top
+of the ratio indicates that you did not have a good turn.
+Once you have viewed the stats from your opponents turn just
+press (c) to continue and start your turn.  When you end your
+turn the report will be displayed again and you can see how
+well you did during your turn.  You can never see what your
+opponent has produced but you can see what you have produced.
+I think this will help you a lot in seeing exactly what the
+computer player did during it's turn.  Special thanks goes
+out to Tim Jordan for motivating me to put this in the game.
+It does add a lot to it.  The report screen does show up at
+the end of the game and it shows how many of each piece was
+produced and killed for both players as well as the total
+strength lost by both players.
+
+
+
+                     8.  Computer Player
+
+
+     I took the old computer player from HT1 and up graded it
+and made it the player you play on novice level.  It is good
+but it doesn't have the finesse that I wanted in a computer
+player.  I wanted a computer player that would find your
+weakest point and exploit it.  I wanted a computer player
+that would attack your weaker castles, attack your weakest
+pieces, kill your special creatures when they appeared, and
+generally play just like I do.  So I threw out the old
+computer player and started over from scratch.  What I came
+up with was a computer player that used my strategies to beat
+me.  Of course I came up with new ones and finally beat it
+consistently, but it is still a very good computer player.
+One of the things I did not like about HT1 is that I had to
+give the computer player more starting castles to make it
+harder.  I did not do that in this game.  In fact I
+handicaped the computer player to get the 'good' level.  I
+forced it to start with a phoenix as the first piece.  This
+means that you get about a seven turn breathing space to find
+your starting castles before the computer player.  Only on
+expert level do you face the computer players full power.
+The computer player does not cheat.  It has to move just like
+you do, attack just like you do, and defend it's castles just
+like you do.  On novice level it does not use the healer or
+the builder.  On good and expert levels it uses the healer
+but not the builder.  I would advise that you do not skip the
+novice level.  It is still a lot of fun to play and it gives
+me a serious run for my money some times.  I designed the
+difficulty levels to pick up where HT1 left off.  I think you
+will find the novice level just as challenging at first as
+the expert level on HT1.  If you find some great new way to
+kick my computer players butt please write and tell me about
+it.  I have figured out a few ways on my own but I programed
+the thing so I might be blind to other methods of beating it.
+
+
+
+                   9.  Destination Command
+
+
+     As you will very quickly see when you play the game, you
+have a lot more pieces to manage than HT1.  This makes a
+destination command invaluable in moving your pieces.  What
+this command does is move a piece from where it is at to
+where ever you want it to go to.  To use the destination
+command you first have to put the pointer on the piece you
+want to move and enter the (M)ovement menu.  The command line
+on the bottom will now display (E)xit (A)ttack (D)estination.
+Press 'd' to start the destination command.  You will then be
+asked to put the pointer on the square you want to move to
+and press the space bar.  The piece will now move toward it's
+destination until it runs out of movement.  At the beginning
+of your next turn you will be asked if you want the piece to
+continue towards it's destination.  If you do, press 'y' and
+the piece will move towards it's destination again until it
+either reaches it or runs out of movement.  When it asks you
+if you want to continue to a destination at the beginning of
+your turn, the destination square will be changed to a bright
+red block.  This makes it easy to see where your piece is
+headed.  There are some general rules about using this
+command.  The piece will always follow the path of least
+resistance towards it's goal.  This usually means that it
+will find the path of the least movement cost but
+occasionally it will get into trouble.  The command is
+actually fairly intelligent.  It will follow a road with good
+accuracy, dodge around pieces, avoid forests and mountain
+ranges, and stop one square away if another piece is in it's
+destination square.  You can not set a piece's destination on
+a castle or high mountains simply because it is impossible to
+ever move into them.  Flying creatures will ignore the roads
+(since they don't benefit from them) and make a bee line
+directly toward their destination.  This destination command
+is what the computer player uses to move it's pieces around.
+There is one case where if the terrain is just right and the
+piece is only two squares away from where it needs to go that
+it could cycle back and forth between two squares.  Sorry
+about this but correcting it caused more harm than good and
+it only appears rarely.  Just change the destination or turn
+it off for that piece.  If you want to cancel the destination
+for a piece and you do not specify this at the beginning of
+your turn you can still set a new destination or cancel it
+all together.  To set a new destination get into the movement
+menu (even though it doesn't have any movement left), press
+'d' and set the new destination for it.  To cancel a piece's
+destination, set the destination of the piece on the square
+where it is already at.  The message "destination cancelled"
+will be displayed.
+
+
+
+                        10.  Graphics
+
+
+You'll notice that the graphics are different between HT1 and
+HT2.  The border has changed colors and the grass is a lot
+greener.  Also some of the pieces have changed a little bit.
+Over all, I like the look of HT2 a lot better and I wish to
+thank David Leamer for his time and patience in helping me
+with the graphics.  I have also changed a little bit on the
+overview screen.  I very quickly decided that I needed some
+way to show what pieces were hurt, and what pieces were hurt
+badly.  This would help me to determine what pieces to
+retreat or heal and also what pieces of my opponent's to
+target for attack.  As a result, the pieces change color
+depending on it's strength and if it has movement left.  A
+bright color means that the piece has movement left and it is
+at full strength.  A slightly darker color means the piece
+has movement left and it is just under full strength.  An
+even darker color means the piece has movement left and it is
+less than half strength.  The darkest color means a piece is
+out of movement and it doesn't tell anything about the
+strength of the piece.  After a few games it is very easy to
+see at a glance what pieces are hurt, what pieces are really
+injured, and what pieces are out of movement.
+
+
+                       11.  The Future
+
+
+     There are still many things I would like to do to this
+game.  I would like to design a better introduction screen
+and a better surrendering screen than just "player x has
+won!"  I would also like to add mouse and sound support.
+There is also another piece called a teleporter I would like
+to add to the game as well as mess around with the terrain a
+little bit.  The biggest thing I would like to do is change
+the castles and let you build your own.  You would start out
+with one castle and you would determine where to build the
+rest of them.  The terrain around a castle would have to be
+developed and it would provide additional food, money, or
+resources for the castle.  You would also design the castle
+from the ground up and it would be subject to siege and
+capture by your opponent at any time.  This would also mean I
+would have to add a lot of new pieces or enlarge the jobs of
+old ones.  I would also like to make the figures more 3-D
+looking and add animation.  I'm not sure yet what I'll
+finally decide on putting into the next hostile takeover.
+What ever I decide on I'll definitely keep you updated.
+Write me and tell me what you liked about this game and what
+you would like to see in future games.
+
+     Michael Taggart
+     606 Roma Ave
+     Jeffersonville, IN  47130  USA
+
+
+
+
+
+                12.  Tips, Hints, and Comments
+
+     1.  The phoenix used to be the most powerful piece in
+         the game but the healer, assassin, and war wizard
+         have all been upgraded.  It would be a tough choice
+         to choose between the four of them.
+
+     2.  When you run out of money and your fighting for a
+         castle and you don't have enough money to boost the
+         defense, you might want to consider surrounding the
+         castle with knights.  It's cheaper.
+
+     3.  Attack his weakest pieces and make sure they die.
+         An almost dead war beast will retreat and come back
+         later to haunt you.
+
+     4.  Please don't distribute this game!  It hurts both me
+         and you when you do.  If you have a copy of this
+         game and you have not registered it, please send $15
+         to:
+             Michael Taggart
+             606 Roma Ave.
+             Jeffersonville, IN 47130  USA
+         If you want to register for both HT1 and HT2 send
+         $20 and be sure and tell me that you want HT1 not
+         HT2.
+
+     5.  A war beast, several knights, a few war wizards, and
+         a healer make an awesome team that is just about
+         unstoppable.
+
+     6.  There are several things that I have added to HT2
+         that I didn't put in this documentation.  It's up to
+         you to find them.  It is next to impossible to beat
+         the computer on expert level without knowing the
+         hidden secrets.  There are four of them.  Good luck.
+
+     7.  I have run into very few bugs on this game.  Either
+         I have become a fantastic programmer (not) or there
+         is a big one out there just waiting to crash my
+         program.  If you get a bug (and not a hidden
+         feature) either send me a saved copy of the game or
+         send me a letter describing exactly what happened
+         and what you did that led up to it.  I'll correct it
+         and get you a new version as soon as possible.
+
+     8.  If you get can't find any of the hidden specialties
+         in the game then send me a self-addressed stamped
+         envelope and I'll send you some hints.
